@@ -30,6 +30,14 @@ Closed 7 Dec.
 > **Before you call:** They are at risk of leaving. They asked whether this will happen again, and the case was closed with no reply on record. Get an answer from support on the cause and prevention before you call.
 
 
+## What it handles
+
+- Cases that were closed without the customer confirming the fix
+- Customer comments that nobody answered
+- Long delays, and who was being waited on
+- Error logs, SQL and ticket IDs, which it leaves out
+- Missing information, which it marks as "Not stated" instead of guessing
+
 ## How to install it
 
 **Claude app:** download `SKILL.md`, go to claude.ai/plugins, choose Add > Upload plugin, and select the file.
@@ -41,21 +49,6 @@ git clone https://github.com/suhirtha03/case-closer.git ~/.claude/skills/case-cl
 ```
 
 Then type `/case-closer` and paste a support case.
-
-## What it handles
-
-- Cases that were closed without the customer confirming the fix
-- Customer comments that nobody answered
-- Long delays, and who was being waited on
-- Error logs, SQL and ticket IDs, which it leaves out
-- Missing information, which it marks as "Not stated" instead of guessing
-
-## How to use it
-
-1. Download this repository as a ZIP file and unzip it.
-2. Put `SKILL.md` in a folder named `case-closer` and zip that folder.
-3. Upload the ZIP file to Claude as a skill.
-4. Start a new chat, type `/case-closer` and paste a support case.
 
 ## Testing
 
