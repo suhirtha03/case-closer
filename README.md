@@ -27,7 +27,20 @@ Closed 7 Dec.
 > **Customer mood:** Unhappy. The problem keeps recurring and they are "thinking about other vendors".  
 > **Time to resolve:** 1 day (opened 5 Dec, fix confirmed 6 Dec, case closed 7 Dec)  
 > **Delay:** No major delay  
-> **Before you call:** They are at risk of leaving. They asked whether this will happen again, and the case was closed with no reply on record. Get an answer from support on the cause and prevention before you call.  
+> **Before you call:** They are at risk of leaving. They asked whether this will happen again, and the case was closed with no reply on record. Get an answer from support on the cause and prevention before you call.
+
+
+## How to install it
+
+**Claude app:** download `SKILL.md`, go to claude.ai/plugins, choose Add > Upload plugin, and select the file.
+
+**Claude Code:** run this in your terminal:
+
+```
+git clone https://github.com/suhirtha03/case-closer.git ~/.claude/skills/case-closer
+```
+
+Then type `/case-closer` and paste a support case.
 
 ## What it handles
 
